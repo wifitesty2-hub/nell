@@ -1,1 +1,1 @@
-http://comux.appcol.net:25461/
+http://10.0.50.3:25461/
